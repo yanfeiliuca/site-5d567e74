@@ -114,6 +114,31 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const path = new URL(request.url).pathname;
+    if (['GET','HEAD'].includes(request.method) && /^\/(pricing|review|contact|privacy|terms|cookies|refund)$/.test(path)) {
+      const target = new URL(request.url); target.pathname += '/';
+      return Response.redirect(target.href, 308);
+    }
+    if (path === '/api/_site/contact') {
+      const reply = (body, status) => Response.json(body, {status, headers:{'Cache-Control':'no-store'}});
+      if (request.method !== 'POST') return reply({error:'method_not_allowed'},405);
+      const origin = request.headers.get('Origin');
+      if (origin && origin !== new URL(request.url).origin) return reply({error:'origin_denied'},403);
+      const data = await request.json().catch(() => null);
+      const email = typeof data?.email === 'string' ? data.email.trim() : '';
+      const message = typeof data?.message === 'string' ? data.message.trim() : '';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || !message || message.length > 3000 || data.consent !== true) return reply({error:'invalid_message'},400);
+      const now = Date.now();
+      const visitor = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(request.headers.get('CF-Connecting-IP') || 'local')))).join('-');
+      const prefix = visitor + ':';
+      const id = crypto.randomUUID();
+      const result = await env.DB.batch([
+        env.DB.prepare('DELETE FROM contact_limits WHERE last_at <= ?').bind(now-86400000),
+        env.DB.prepare('INSERT INTO contact_limits SELECT ?, ? WHERE (SELECT count(*) FROM contact_limits WHERE visitor LIKE ? AND last_at > ?) < 3 AND (SELECT count(*) FROM contact_limits WHERE visitor LIKE ?) < 10').bind(prefix+id,now,prefix+'%',now-600000,prefix+'%'),
+        env.DB.prepare('INSERT INTO shipsite_contact_messages SELECT ?, ?, ?, ? WHERE EXISTS (SELECT 1 FROM contact_limits WHERE visitor = ?)').bind(id,'/contact/',JSON.stringify({email,message,consent:true}),new Date(now).toISOString(),prefix+id)
+      ]);
+      return result[2].meta.changes ? reply({ok:true},201) : Response.json({error:'rate_limited'},{status:429,headers:{'Retry-After':'600','Cache-Control':'no-store'}});
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
