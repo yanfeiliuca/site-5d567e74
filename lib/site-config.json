@@ -1,0 +1,975 @@
+{
+  "title": "桌面卡通猫样式的蕃茄时钟｜免安装猫咪番茄钟",
+  "description": "打开网页就能开始专注，卡通猫陪你倒计时；支持的浏览器可开小窗切窗看时间，到点提醒休息。",
+  "brandName": "桌面卡通猫样式的蕃茄时钟",
+  "domain": "site-5d567e74.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "桌面卡通猫样式的蕃茄时钟｜免费、免安装猫咪番茄钟",
+      "description": "桌面卡通猫样式的蕃茄时钟，打开网页就能免费开一轮专注。猫咪陪你倒计时；支持的电脑浏览器可开小窗，切到作业窗口接着看时间，专注结束进入待休息。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "计时器",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "d306404f265566810133842fd51f0e7de1b24a19cab7d329acf20021d81ba91a",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:2e646e741abe282e70eac5aae770f563e173bb9fb903fe068af3ab1d4ff7cb9f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "桌面卡通猫样式的蕃茄时钟价格：免费计时与复盘会员",
+      "description": "番茄钟价格一页看清：猫咪倒计时免费使用；想把专注记录存到云端、按月对比和导出的人，可选按月或按年付费的复盘会员。",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "价格",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "318b9e0c22738f9f5e6eee738bf2448d858d2256d595beeefd5111a4fd5e5686",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:582212386211a3e96549985c9dcc11afac070a6c19c4c0c3ee6829f2d73e3c49",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/review/",
+      "contentKey": "review",
+      "title": "桌面卡通猫样式的蕃茄时钟复盘记录：历史、对比与导出",
+      "description": "复盘会员在这里查看专注历史、对比不同月份，并导出自己的记录。",
+      "index": false,
+      "canonical": "/review/",
+      "navLabel": "复盘记录",
+      "role": "feature",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/review/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4ac1028db929fed6516451a551d1ac0333e4b63418e7e917502c363d08ff573d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:05c1d614b620905b8a191ce1d490fa7ab36cf6eb611333952de53ed6ec877b83",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "桌面卡通猫样式的蕃茄时钟｜联系我们",
+      "description": "向桌面卡通猫样式的蕃茄时钟反馈计时或小窗问题、咨询复盘会员扣款、提出隐私与删除请求。用本页表单留言。",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "联系我们",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "029e09bb1567d2b9d69c0b53b71d947863a4be2e097a7e2eedc6e3308f9f3229",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:bfb2de303d32d635568733213b5c661159e94e19ff53bea00b4ed5a815cd5ece",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "桌面卡通猫样式的蕃茄时钟隐私说明",
+      "description": "隐私说明：计时留在浏览器里的内容、账户与云端专注记录、付款和留言信息分别如何使用，以及怎样删除。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "77317054545c664cabc34642c6bc7e736b624781058c71ff14839ede38a32a84",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:78f31f1c9c319d0606a8c81186ac840a3f136da1c88186ef5880cda1ddf011da",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "桌面卡通猫样式的蕃茄时钟｜服务条款",
+      "description": "使用桌面卡通猫样式的蕃茄时钟前需要了解的规则：服务范围、账户与复盘会员、可接受的使用方式和责任限制。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "服务条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2e7457bff1f1794130934c8c1a0ce7907bde1c4c6bef1bb23fa757cd7c401591",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b345c912f8b5e26d5a64e4b9ca29739c4243e1e1e1352bf315d9f63a1af6a7e5",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "桌面卡通猫样式的蕃茄时钟｜本地存储说明",
+      "description": "桌面卡通猫样式的蕃茄时钟在浏览器里保存哪些本机偏好、登录时如何使用 Cookie，以及怎样清除。",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "本地存储说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e41f5bc9960e986da63fc6d25e29a681b227076898f241900da59d8135b56977",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:4ab0dcebd29d10dc76e7cd85824ac84d895cb5291d4bc26f31ea2015b6f9b31b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "桌面卡通猫样式的蕃茄时钟｜退款与取消",
+      "description": "如何取消桌面卡通猫样式的蕃茄时钟复盘会员、取消何时生效、哪些扣款情况可以申请退款。",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "退款与取消",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d4ffcfc72ab6f7e28c2f70c62c3cc196b31d4a33a3631a608c9a6541c0d30494",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7b4d0af0d1e1d3820ea20774c45adadcfe242ad2ce562e13434cfa8ec568073a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-06"
+    }
+  ],
+  "nav": [
+    {
+      "label": "计时器",
+      "href": "/"
+    },
+    {
+      "label": "价格",
+      "href": "/pricing/"
+    },
+    {
+      "label": "复盘记录",
+      "href": "/review/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#f4f9f7",
+    "surface": "#b7e5cc",
+    "text": "#163d37",
+    "accent": "#16543d",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.35,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1160,
+    "colors": {
+      "background": "#f4f9f7",
+      "surface": "#b7e5cc",
+      "text": "#163d37",
+      "accent": "#16543d",
+      "secondary": "#507762",
+      "gradient": {
+        "angle": 195,
+        "from": "#d9e5e1",
+        "to": "#b1c8bf"
+      },
+      "font": "'PingFang SC','Microsoft YaHei',sans-serif",
+      "headingFont": "'PingFang SC','Microsoft YaHei',sans-serif"
+    },
+    "variantDefaults": {},
+    "aestheticDirection": "窗边守时猫",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.2
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "休息等你停笔",
+      "lede": "切去做题时，猫陪你看着剩余时间。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "豆青色计时面，猫与剩余时间并排",
+          "source": "tool",
+          "capability": "cat-clock"
+        },
+        {
+          "type": "steps",
+          "source": "use"
+        },
+        {
+          "type": "cards",
+          "source": "rhythm"
+        },
+        {
+          "type": "table",
+          "source": "compatibility",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "compare"
+          },
+          {
+            "type": "prose",
+            "source": "trust"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "source": "email"
+          },
+          {
+            "type": "steps",
+            "source": "email"
+          },
+          {
+            "type": "actions",
+            "source": "manage"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/review/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "dataGrid",
+            "source": "history"
+          },
+          {
+            "type": "actions",
+            "source": "compare-export"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "工作联系表单 data-shipsite-contact"
+          },
+          {
+            "type": "prose",
+            "source": "topics"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "device"
+          },
+          {
+            "type": "table",
+            "source": "account-data"
+          },
+          {
+            "type": "prose",
+            "source": "sharing"
+          },
+          {
+            "type": "actions",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "service"
+          },
+          {
+            "type": "prose",
+            "source": "account"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "stored"
+          },
+          {
+            "type": "steps",
+            "source": "clear"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "cancel"
+          },
+          {
+            "type": "prose",
+            "source": "refunds"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "豆青色计时面，猫与剩余时间并排",
+            "source": "tool",
+            "capability": "cat-clock"
+          },
+          {
+            "type": "steps",
+            "source": "use"
+          },
+          {
+            "type": "cards",
+            "source": "rhythm"
+          },
+          {
+            "type": "table",
+            "source": "compatibility",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "start"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "cat-clock",
+      "title": "猫咪计时台",
+      "jtbd": "根据访客选择的专注和休息时长在浏览器内开始、暂停和继续计时，在原页及可用小窗显示同一阶段与剩余时间，并在专注自然结束时切换到待休息状态。",
+      "inputs": [
+        {
+          "id": "focus",
+          "kind": "number",
+          "label": "专注分钟",
+          "required": true
+        },
+        {
+          "id": "rest",
+          "kind": "number",
+          "label": "休息分钟",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "阶段与剩余时间",
+        "description": "阶段和实际剩余分秒；重置回所选时长，待休息保留完整休息时间。"
+      },
+      "acceptance": [
+        {
+          "id": "resume-reset",
+          "given": {
+            "focus": "7",
+            "rest": "3"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "07:00"
+            },
+            {
+              "kind": "contains",
+              "value": "准备开始"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "专注中"
+            },
+            {
+              "do": "click",
+              "target": "暂停"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "已暂停"
+            },
+            {
+              "do": "click",
+              "target": "继续"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "专注中"
+            },
+            {
+              "do": "click",
+              "target": "重置"
+            }
+          ]
+        },
+        {
+          "id": "hold-full-break",
+          "given": {
+            "focus": "1",
+            "rest": "3"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "休息中"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 10000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "待休息"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "03:00"
+            },
+            {
+              "do": "wait",
+              "ms": 2100
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "03:00"
+            },
+            {
+              "do": "click",
+              "target": "开始休息"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "计时留在本机，只有会员保存的记录进入账户。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "根据访客选择的专注和休息时长在浏览器内开始、暂停和继续计时，在原页及可用小窗显示同一阶段与剩余时间，并在专注自然结束时切换到待休息状态。"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "b11b0ee3aba72ee4083e5cb204b985b3e5899b26814342f2b106c2c40f579184",
+  "assetPlan": [
+    {
+      "path": "/images/set-pencil.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/11889671/pexels-photo-11889671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-text-on-a-notebook-11889671/",
+      "license": "pexels-license",
+      "attribution": "Connor Scott McManus via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "rhythm",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "裁到手与练习本"
+    },
+    {
+      "path": "/images/rest-water.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/16141830/pexels-photo-16141830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/man-pouring-water-to-glass-on-table-16141830/",
+      "license": "pexels-license",
+      "attribution": "Doğu Tuncer via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "use",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "随休息步骤收束，横向近景"
+    },
+    {
+      "path": "/images/study-window.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/6549587/pexels-photo-6549587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-man-using-his-laptop-while-sitting-6549587/",
+      "license": "pexels-license",
+      "attribution": "Tima Miroshnichenko via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "compatibility",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "留书桌和阅读者，与支持表并读"
+    },
+    {
+      "path": "/images/phone-study.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/8500276/pexels-photo-8500276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/person-holding-black-mobile-phone-while-reading-a-book-8500276/",
+      "license": "pexels-license",
+      "attribution": "RDNE Stock project via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "faq",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "随手机问答展开，裁掉空背景"
+    },
+    {
+      "path": "/images/entities/pip-chrome.svg",
+      "subject": "Chrome",
+      "purpose": "",
+      "alt": "Chrome",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pip-chrome",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pip-edge.svg",
+      "subject": "Edge",
+      "purpose": "",
+      "alt": "Edge",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pip-edge",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pip-firefox.svg",
+      "subject": "Firefox",
+      "purpose": "",
+      "alt": "Firefox",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pip-firefox",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pip-safari.svg",
+      "subject": "Safari",
+      "purpose": "",
+      "alt": "Safari",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pip-safari",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#f4f9f7;--surface:#b7e5cc;--text:#163d37;--accent:#16543d;--edge:#507762;--related:12px;--group:24px;--section:48px}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:17px/1.75 'PingFang SC','Microsoft YaHei',sans-serif}.container{width:min(1160px,calc(100% - 32px));margin-inline:auto}h1,h2,h3,.lead{text-wrap:balance}p,li,figcaption{text-wrap:pretty;overflow-wrap:anywhere}p{max-width:36em}.primary{background:var(--accent);color:white;border:0;border-radius:10px;padding:10px 24px;min-height:48px}.primary:hover{background:#093c29}.primary:active{background:#072f21;transform:translateY(2px)}.primary[aria-disabled=true]{background:#688276}:focus-visible{outline:3px solid var(--text);outline-offset:3px}.cat{border:2px solid var(--edge);border-radius:24px}.cat:hover{outline:3px solid var(--edge)}.cat:active{transform:translateY(3px)}input,select,textarea{border:2px solid var(--edge);border-radius:6px;color:var(--text);font:inherit}.digits{font-variant-numeric:tabular-nums}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "cat-clock"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [],
+  "ogImage": "/images/phone-study.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "计时与复盘",
+      "links": [
+        {
+          "label": "计时器",
+          "href": "/"
+        },
+        {
+          "label": "复盘记录",
+          "href": "/review/"
+        },
+        {
+          "label": "价格",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "帮助与说明",
+      "links": [
+        {
+          "label": "联系我们",
+          "href": "/contact/"
+        },
+        {
+          "label": "隐私说明",
+          "href": "/privacy/"
+        },
+        {
+          "label": "服务条款",
+          "href": "/terms/"
+        },
+        {
+          "label": "本地存储说明",
+          "href": "/cookies/"
+        },
+        {
+          "label": "退款与取消",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "本站由站长独立运营，与番茄猫没有隶属或合作关系。"
+}

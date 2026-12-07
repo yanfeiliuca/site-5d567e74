@@ -1,0 +1,3 @@
+'use client';
+import {useState} from 'react';
+export default function ContactForm(){const [note,set]=useState('');return <form data-shipsite-contact action="/api/_site/contact" method="post" onSubmit={async e=>{e.preventDefault();const f=e.currentTarget;set('正在发送…');try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...Object.fromEntries(new FormData(f)),path:'/contact/'})});if(!r.ok)throw Error();f.reset();set('留言已送达。')}catch{set('未能发送，请稍后重试。')}}}><label>回复邮箱<input name="email" type="email" required/></label><label>留言<textarea name="message" required maxLength={4000}/></label><button>发送留言</button><p role="status">{note}</p></form>}

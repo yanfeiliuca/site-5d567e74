@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06T05:06:11.105Z",
+  "assets": {
+    "/images/phone-study.png": {
+      "path": "/images/phone-study.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#181717",
+        "#262426",
+        "#13110f",
+        "#373233",
+        "#0f0d0a"
+      ],
+      "contentDescription": "A person holds a smartphone displaying a messaging app beside an open book at a classroom desk; other students and desks are blurred in the background.",
+      "subjectTags": [
+        "student",
+        "smartphone",
+        "classroom",
+        "book",
+        "studying"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T05:06:11.105Z",
+      "sourceEtag": "b817ce01d180aba31534bcfe48f77999"
+    },
+    "/images/rest-water.png": {
+      "path": "/images/rest-water.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#010000",
+        "#160402",
+        "#d6c7b9",
+        "#b8a79b",
+        "#9d6755"
+      ],
+      "contentDescription": "A hand pours water from a bottle into a glass on a dining table surrounded by plates of food and cutlery.",
+      "subjectTags": [
+        "water",
+        "pouring",
+        "glass",
+        "hand",
+        "dining"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T05:06:11.105Z",
+      "sourceEtag": "328dc1ed9b229e52da5c28517c9e8fde"
+    },
+    "/images/set-pencil.png": {
+      "path": "/images/set-pencil.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#d5dad8",
+        "#c5ccca",
+        "#cdd4d3",
+        "#d9e1de",
+        "#bbc4c4"
+      ],
+      "contentDescription": "A close-up of a printed handwriting worksheet on a wooden surface, showing sentence-writing instructions and lined practice space.",
+      "subjectTags": [
+        "worksheet",
+        "handwriting",
+        "education",
+        "paper",
+        "wood"
+      ],
+      "composition": "text-heavy-graphic",
+      "textDensity": "heavy",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T05:06:11.105Z",
+      "sourceEtag": "85a54624fc382c91580ee114202a6bd5"
+    },
+    "/images/study-window.png": {
+      "path": "/images/study-window.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#4a4949",
+        "#1b1916",
+        "#443c38",
+        "#37322d",
+        "#596878"
+      ],
+      "contentDescription": "A person wearing glasses sits at a library table reading from an open book beside a laptop, with large windows behind him.",
+      "subjectTags": [
+        "student",
+        "library",
+        "laptop",
+        "book",
+        "reading",
+        "window"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-06T05:06:11.105Z",
+      "sourceEtag": "77a424c061517f3b0d0058ce452ae9fe"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-06T05:06:11.105Z"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "title": "桌面卡通猫样式的蕃茄时钟｜免费、免安装猫咪番茄钟",
+  "description": "桌面卡通猫样式的蕃茄时钟，打开网页就能免费开一轮专注。猫咪陪你倒计时；支持的电脑浏览器可开小窗，切到作业窗口接着看时间，专注结束进入待休息。",
+  "h1": "桌面卡通猫样式的蕃茄时钟计时器",
+  "heroText": "自习时切到题目页，计时器就被盖住了？这个免费的桌面卡通猫样式的蕃茄时钟开在网页里，不用安装。点开始，看着卡通猫旁的剩余时间进入专注；每天前 5 轮连账号也不用。",
+  "ctas": [
+    {
+      "label": "开始一轮专注",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "看免费与会员区别",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "猫咪计时台",
+      "body": "选好专注和休息各多长，就得到一个会走的倒计时。跨设备回看记录属于[复盘会员](/pricing/)。"
+    },
+    {
+      "id": "use",
+      "title": "开钟、切窗、休息",
+      "body": "一轮只有三个时刻需要你动手或抬眼。",
+      "steps": [
+        {
+          "title": "开钟",
+          "body": "按手头任务定时长，然后开始。中途被叫走可以暂停，回来从停下的地方继续。"
+        },
+        {
+          "title": "切窗",
+          "body": "想让时间留在眼前，就在切走前打开小窗，再去看网课、PDF 或题库。小窗和原页显示同一个阶段、同一个读数。"
+        },
+        {
+          "title": "休息",
+          "body": "专注自然走完后，计时器换到待休息状态，用文字告诉你该停笔了。起身喝水、看看远处，准备好再进入休息。"
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "title": "时长怎么定",
+      "body": "计时设置没有标准答案，下面是三种起步建议，按自己的状态增减。",
+      "items": [
+        {
+          "title": "背单词、整理错题",
+          "body": "建议专注 25 分钟、休息 5 分钟，也就是常说的经典番茄节奏。发现回忆变慢、连续看错行，下一轮就缩短一些。"
+        },
+        {
+          "title": "做整套阅读或大题",
+          "body": "可以试专注 45 分钟、休息 10 分钟。解题思路常在半路被打断时，长一点的一轮更合适。"
+        },
+        {
+          "title": "迟迟不想开始",
+          "body": "先定专注 15 分钟、休息 3 分钟。完成一轮短的，再决定下一轮要不要加长。"
+        },
+        {
+          "title": "开始前只定一件事",
+          "body": "把这一轮要交付的东西写在草稿纸上，例如“第三单元错题订正完”，到点时一眼就知道做到哪了。"
+        },
+        {
+          "title": "休息时离开题目",
+          "body": "站起来走几步、接杯水。刷短视频容易越过休息时间，回到座位也更难进入状态。"
+        }
+      ]
+    },
+    {
+      "id": "compatibility",
+      "title": "小窗与浏览器兼容性",
+      "body": "悬浮小窗依靠浏览器的文档画中画功能，[MDN 的接口说明](https://developer.mozilla.org/en-US/docs/Web/API/Document_Picture-in-Picture_API)指出它能开出置顶窗口，但主流浏览器并非全都支持。",
+      "items": [
+        {
+          "title": "需要你亲手打开",
+          "body": "浏览器要求小窗由点击等操作触发（见 [MDN 的打开条件](https://developer.mozilla.org/en-US/docs/Web/API/DocumentPictureInPicture/requestWindow)），所以它不会自己弹出来。"
+        },
+        {
+          "title": "打不开或关掉了",
+          "body": "这一轮照常走，回到原页就能接着看，不用重新开始。"
+        },
+        {
+          "title": "原页要留着",
+          "body": "小窗依附于打开它的网页。把计时页整个关掉，小窗也会一起消失。"
+        },
+        {
+          "title": "版本号不等于实测",
+          "body": "学校或公司电脑可能限制浏览器功能。正式自习前，先开一轮短的，切到作业软件看看小窗还在不在。"
+        }
+      ],
+      "table": {
+        "caption": "文档画中画支持情况（Chrome 开发者文档与 MDN 的 Firefox 151 发行说明，2026-12-04 查阅；指电脑版）",
+        "columns": [
+          "浏览器",
+          "能否开小窗",
+          "你该怎么看时间"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Chrome",
+              "116 版起支持",
+              "打开小窗后切到作业窗口"
+            ],
+            "status": "working",
+            "recordKey": "pip-chrome",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-04",
+            "sourceUrl": "https://developer.chrome.com/docs/web-platform/document-picture-in-picture/"
+          },
+          {
+            "cells": [
+              "Edge",
+              "116 版起支持",
+              "打开小窗后切到作业窗口"
+            ],
+            "status": "working",
+            "recordKey": "pip-edge",
+            "evidenceRefs": [
+              "ev_052"
+            ],
+            "observedAt": "2026-12-04",
+            "sourceUrl": "https://developer.chrome.com/docs/web-platform/document-picture-in-picture/"
+          },
+          {
+            "cells": [
+              "Firefox",
+              "151 版起支持",
+              "打开小窗后切到作业窗口"
+            ],
+            "status": "working",
+            "recordKey": "pip-firefox",
+            "observedAt": "2026-12-04",
+            "sourceUrl": "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/151"
+          },
+          {
+            "cells": [
+              "Safari",
+              "不支持",
+              "留在原页，或把浏览器与作业并排摆放"
+            ],
+            "status": "working",
+            "recordKey": "pip-safari",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-12-04",
+            "sourceUrl": "https://developer.chrome.com/docs/web-platform/document-picture-in-picture/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "常见问题",
+      "body": "开钟前后还可能想知道这些。"
+    },
+    {
+      "id": "start",
+      "title": "开一轮试试",
+      "body": "手边那道题，现在就能计上时：[开始一轮专注](/)。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "一天超过 5 轮怎么办？",
+      "answer": "开第 6 轮前，网页会请你用邮箱收一个确认链接，注册免费会员后接着用，不收费。次数按北京时间每天、同一浏览器计算；暂停、继续、休息和切窗都不另算一次，已经在走的那一轮也不会被打断。"
+    },
+    {
+      "question": "电脑锁屏或休眠后，还能准时提醒吗？",
+      "answer": "不能保证。锁屏、休眠或浏览器在后台受限时，休息提醒可能要等你回来才看得到。回到计时页后先看当前阶段和剩余时间；重要的考试或会议，请另外设一个手机或系统闹钟。"
+    },
+    {
+      "question": "手机上能用吗？",
+      "answer": "可以在手机浏览器里打开计时页。上面的小窗说明只针对电脑版浏览器，手机上请让计时页留在前台查看。它是网页，不提供手机桌面小组件，也不会在后台替你常驻一只猫。"
+    },
+    {
+      "question": "它和装在电脑里的桌面猫有什么不同？",
+      "answer": "网页版随开随用，但没有开机自启和系统托盘。想要一只常驻桌面的猫，可以看看[番茄猫的 Windows 安装包](https://github.com/Waynechan30/tomato-cat/releases)，它的发布页写明支持 Windows 10/11、透明悬浮和托盘常驻（2026-11-27 查阅）。本站与它没有隶属或合作关系。"
+    },
+    {
+      "question": "选过的时长会保存到哪里？",
+      "answer": "时长这类本机偏好存在当前浏览器里，换一台电脑或清除浏览器数据后需要重新选。具体存了什么、怎样删除，见[隐私说明](/privacy/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "桌面卡通猫样式的蕃茄时钟",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "桌面卡通猫样式的蕃茄时钟",
+        "url": "https://site.example/",
+        "inLanguage": "zh-CN",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "桌面卡通猫样式的蕃茄时钟",
+        "url": "https://site.example/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "一天超过 5 轮怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "开第 6 轮前，网页会请你用邮箱收一个确认链接，注册免费会员后接着用，不收费。次数按北京时间每天、同一浏览器计算；暂停、继续、休息和切窗都不另算一次，已经在走的那一轮也不会被打断。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "电脑锁屏或休眠后，还能准时提醒吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不能保证。锁屏、休眠或浏览器在后台受限时，休息提醒可能要等你回来才看得到。回到计时页后先看当前阶段和剩余时间；重要的考试或会议，请另外设一个手机或系统闹钟。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "手机上能用吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以在手机浏览器里打开计时页。上面的小窗说明只针对电脑版浏览器，手机上请让计时页留在前台查看。它是网页，不提供手机桌面小组件，也不会在后台替你常驻一只猫。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "它和装在电脑里的桌面猫有什么不同？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "网页版随开随用，但没有开机自启和系统托盘。想要一只常驻桌面的猫，可以看看番茄猫的 Windows 安装包，它的发布页写明支持 Windows 10/11、透明悬浮和托盘常驻（2026-11-27 查阅）。本站与它没有隶属或合作关系。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "选过的时长会保存到哪里？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "时长这类本机偏好存在当前浏览器里，换一台电脑或清除浏览器数据后需要重新选。具体存了什么、怎样删除，见隐私说明。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

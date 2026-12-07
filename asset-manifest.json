@@ -1,0 +1,14 @@
+{
+  "available": [
+    "/images/phone-study.png",
+    "/images/rest-water.png",
+    "/images/set-pencil.png",
+    "/images/study-window.png",
+    "/images/vision-manifest.json",
+    "/images/entities/pip-chrome.svg",
+    "/images/entities/pip-edge.svg",
+    "/images/entities/pip-firefox.svg",
+    "/images/entities/pip-safari.svg"
+  ],
+  "missing": []
+}

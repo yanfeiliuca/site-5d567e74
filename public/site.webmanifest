@@ -1,0 +1,16 @@
+{
+  "name": "桌面卡通猫样式的蕃茄时钟",
+  "short_name": "桌面卡通猫样式的蕃茄时钟",
+  "description": "打开网页就能开始专注，卡通猫陪你倒计时；支持的浏览器可开小窗切窗看时间，到点提醒休息。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f4f9f7",
+  "theme_color": "#f4f9f7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

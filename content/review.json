@@ -1,0 +1,44 @@
+{
+  "title": "桌面卡通猫样式的蕃茄时钟复盘记录：历史、对比与导出",
+  "description": "复盘会员在这里查看专注历史、对比不同月份，并导出自己的记录。",
+  "h1": "专注复盘记录",
+  "heroText": "这里列出本浏览器保存的近期专注记录。云端历史、月度对比与导出尚未开放。",
+  "ctas": [
+    {
+      "label": "了解复盘会员",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "history",
+      "title": "回看历史",
+      "body": "记录仅来自这台设备。",
+      "items": [
+        {
+          "title": "还没有记录时",
+          "body": "页面会是空的。先到[首页开一段专注](/)，记录产生后再回来。"
+        },
+        {
+          "title": "能看多久、存多少",
+          "body": "各项额度以[价格页的对比表](/pricing/)为准。"
+        }
+      ]
+    },
+    {
+      "id": "compare-export",
+      "title": "对比与导出",
+      "body": "复盘靠比较，不靠单日数字。",
+      "items"如需帮助，请[联系我们](/contact/)。"
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "专注复盘记录",
+    "url": "https://site.example/review/"
+  }
+}
